@@ -1,3 +1,7 @@
+# Deprecated
+
+This repository is deprecated. Please use [this repository](https://github.com/argentlabs/upgrade-v0-account) instead.
+
 ## What?
 
 This project helps to upgrade Argent account, v0.2.3, to a version that can be used in the extension.
@@ -5,7 +9,7 @@ NOTE: this only works on mainnet
 
 ## How?
 
-Install bun https://bun.sh/docs/installation
+Install bun <https://bun.sh/docs/installation>
 
 Run
 
